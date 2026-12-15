@@ -1,0 +1,55 @@
+{
+    "power_unit": "MW",
+    "money_unit": "PLN",
+    "money_scale": 1,
+    "power_scale": 1,
+    "dpi": 200,
+    "tol": 0.1,
+    "plots_dir": "plots",
+    "base_year": 2024,
+    "default_plot_size": [
+        15,
+        10
+    ],
+    "color_prefix": "NONE",
+    "aggregate_prefix": "NONE",
+    "aggregate_order": [
+        "NONE"
+    ],
+    "substation_types": [],
+    "HourlyPlots": {
+        "hour_range": [
+            [168, 335],
+            [2520, 2687],
+            [4872, 5039],
+            [7224, 7391]
+        ]
+    },
+    "HourlySummaryPlots": {
+        "et_type_to_et_demand": {}
+    },
+    "HourlyDumpPlots": {},
+    "GenerationPlot_off": {
+        "power_unit": "GW",
+        "power_scale": 1e-3,
+        "tol": 0.0001
+    },
+    "InstalledCapacityPlot_off": {},
+    "CostPlot_off": {
+        "money_unit": "mln PLN",
+        "money_scale": 1e-3
+    },
+    "LevelizedCostsPlot_off": {},
+    "FractionPlot_off": {},
+    "MeritOrderPlot_off": {
+        "energy_types": [
+            "EE_INNER",
+            "HEAT_INNER",
+            "HEAT_OUTER",
+            "EE_OUTER"
+        ]
+    },
+    "LbsHourlyPlots_off": {
+        "et_type_to_et_demand": {}
+    }
+}

@@ -1,0 +1,3 @@
+[console_scripts]
+comparison_plots = KP_runner.engine.jobs.generate_plots.comparison_plots:main
+generate_plots = KP_runner.engine.jobs.generate_plots.graph_engine.graph_engine:main

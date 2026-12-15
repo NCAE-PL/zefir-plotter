@@ -1,0 +1,6 @@
+* text=auto
+*.xlsx filter=lfs diff=lfs merge=lfs -text
+
+# When merging main → dev, keep the dev-side development version (.devN).
+# Requires: git config merge.ours.driver true  (CI sync job sets this).
+__version__.py merge=ours
