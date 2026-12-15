@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zefir-utils"
-version = "2.1.0"
+dynamic = ["version"]
 description = "Zefir utils"
 authors = [
     { name = "NCBJ", email = "admin@idea.edu.pl" }
